@@ -1,314 +1,286 @@
 
 
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ofer Hillman | BI Developer</title>
 
-<title>Ofer Hillman | BI Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
 
-<style>
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#0b1120;
+      color:#ffffff;
+      line-height:1.6;
+    }
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-scroll-behavior:smooth;
-}
+    a{
+      text-decoration:none;
+      color:inherit;
+    }
 
-body{
-font-family:'Inter',sans-serif;
-background:#070b14;
-color:white;
-overflow-x:hidden;
-}
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+    }
 
-body::before{
-content:'';
-position:fixed;
-width:100%;
-height:100%;
-background:
-radial-gradient(circle at top left,#1e3a8a33,transparent 35%),
-radial-gradient(circle at bottom right,#06b6d433,transparent 35%);
-z-index:-1;
-}
+    nav{
+      position:fixed;
+      top:0;
+      width:100%;
+      background:rgba(11,17,32,0.92);
+      backdrop-filter:blur(10px);
+      z-index:1000;
+      border-bottom:1px solid rgba(255,255,255,0.08);
+    }
 
-nav{
-position:fixed;
-top:0;
-width:100%;
-padding:24px 8%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-backdrop-filter:blur(10px);
-background:rgba(7,11,20,0.7);
-z-index:1000;
-border-bottom:1px solid rgba(255,255,255,0.08);
-}
+    .nav-content{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 0;
+    }
 
-nav h1{
-font-size:22px;
-font-weight:800;
-letter-spacing:1px;
-}
+    .logo{
+      font-size:1.4rem;
+      font-weight:700;
+      color:#60a5fa;
+    }
 
-nav a{
-color:#d1d5db;
-text-decoration:none;
-margin-left:28px;
-transition:0.3s;
-font-size:15px;
-}
+    .nav-links{
+      display:flex;
+      gap:30px;
+    }
 
-nav a:hover{
-color:#38bdf8;
-}
+    .nav-links a{
+      transition:0.3s;
+      color:#d1d5db;
+    }
 
-.hero{
-min-height:100vh;
-display:flex;
-align-items:center;
-padding:0 8%;
-}
+    .nav-links a:hover{
+      color:#60a5fa;
+    }
 
-.hero-content{
-max-width:760px;
-}
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      background:
+      radial-gradient(circle at top right,#1e3a8a 0%,transparent 30%),
+      #0b1120;
+    }
 
-.hero h2{
-font-size:20px;
-font-weight:500;
-color:#38bdf8;
-margin-bottom:12px;
-}
+    .hero-content{
+      max-width:700px;
+    }
 
-.hero h1{
-font-size:72px;
-line-height:1.05;
-font-weight:800;
-margin-bottom:24px;
-}
+    .hero h1{
+      font-size:4rem;
+      line-height:1.1;
+      margin-bottom:20px;
+    }
 
-.hero p{
-font-size:20px;
-line-height:1.8;
-color:#cbd5e1;
-margin-bottom:36px;
-max-width:700px;
-}
+    .hero h1 span{
+      color:#60a5fa;
+    }
 
-.buttons{
-display:flex;
-gap:18px;
-flex-wrap:wrap;
-}
+    .hero p{
+      color:#cbd5e1;
+      font-size:1.1rem;
+      margin-bottom:35px;
+    }
 
-.btn{
-padding:14px 28px;
-border-radius:12px;
-text-decoration:none;
-font-weight:600;
-transition:0.3s;
-}
+    .buttons{
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+    }
 
-.primary{
-background:linear-gradient(135deg,#0ea5e9,#2563eb);
-color:white;
-}
+    .btn{
+      padding:14px 28px;
+      border-radius:10px;
+      font-weight:600;
+      transition:0.3s;
+    }
 
-.primary:hover{
-transform:translateY(-2px);
-box-shadow:0 12px 30px rgba(37,99,235,0.35);
-}
+    .btn-primary{
+      background:#2563eb;
+      color:white;
+    }
 
-.secondary{
-border:1px solid rgba(255,255,255,0.15);
-color:white;
-}
+    .btn-primary:hover{
+      background:#1d4ed8;
+      transform:translateY(-2px);
+    }
 
-.secondary:hover{
-background:rgba(255,255,255,0.06);
-}
+    .btn-secondary{
+      border:1px solid #334155;
+      color:white;
+    }
 
-section{
-padding:110px 8%;
-}
+    .btn-secondary:hover{
+      border-color:#60a5fa;
+      color:#60a5fa;
+    }
 
-.section-title{
-font-size:42px;
-margin-bottom:50px;
-font-weight:800;
-}
+    section{
+      padding:100px 0;
+    }
 
-.about{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:50px;
-align-items:start;
-}
+    .section-title{
+      font-size:2.3rem;
+      margin-bottom:50px;
+      color:#60a5fa;
+      text-align:center;
+    }
 
-.card{
-background:rgba(255,255,255,0.04);
-border:1px solid rgba(255,255,255,0.08);
-padding:32px;
-border-radius:24px;
-backdrop-filter:blur(12px);
-transition:0.3s;
-}
+    .about{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:50px;
+      align-items:center;
+    }
 
-.card:hover{
-transform:translateY(-4px);
-border-color:#38bdf8;
-}
+    .card{
+      background:#111827;
+      padding:30px;
+      border-radius:18px;
+      border:1px solid rgba(255,255,255,0.06);
+      transition:0.3s;
+    }
 
-.card h3{
-margin-bottom:18px;
-font-size:24px;
-}
+    .card:hover{
+      transform:translateY(-5px);
+      border-color:#2563eb;
+    }
 
-.card p{
-line-height:1.9;
-color:#cbd5e1;
-}
+    .experience-item{
+      margin-bottom:30px;
+    }
 
-.timeline{
-display:flex;
-flex-direction:column;
-gap:28px;
-}
+    .experience-item h3{
+      color:#ffffff;
+      margin-bottom:5px;
+    }
 
-.job{
-padding:30px;
-border-radius:22px;
-background:rgba(255,255,255,0.04);
-border:1px solid rgba(255,255,255,0.08);
-}
+    .experience-item span{
+      color:#60a5fa;
+      font-size:0.95rem;
+    }
 
-.job h3{
-font-size:26px;
-margin-bottom:10px;
-}
+    .skills{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:20px;
+    }
 
-.job span{
-color:#38bdf8;
-font-size:14px;
-font-weight:600;
-}
+    .skill{
+      background:#111827;
+      padding:20px;
+      border-radius:14px;
+      text-align:center;
+      border:1px solid rgba(255,255,255,0.06);
+      transition:0.3s;
+    }
 
-.job ul{
-margin-top:18px;
-padding-left:20px;
-line-height:1.9;
-color:#d1d5db;
-}
+    .skill:hover{
+      background:#172554;
+      transform:translateY(-5px);
+    }
 
-.skills{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
-gap:20px;
-}
+    .projects{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:25px;
+    }
 
-.skill{
-padding:24px;
-border-radius:18px;
-background:rgba(255,255,255,0.04);
-border:1px solid rgba(255,255,255,0.08);
-text-align:center;
-font-weight:600;
-transition:0.3s;
-}
+    .project-card{
+      background:#111827;
+      border-radius:18px;
+      padding:30px;
+      border:1px solid rgba(255,255,255,0.06);
+      transition:0.3s;
+    }
 
-.skill:hover{
-background:#0f172a;
-transform:translateY(-4px);
-}
+    .project-card:hover{
+      transform:translateY(-5px);
+      border-color:#2563eb;
+    }
 
-.contact{
-text-align:center;
-}
+    .project-card h3{
+      margin-bottom:15px;
+      color:#60a5fa;
+    }
 
-.contact p{
-font-size:18px;
-margin-bottom:12px;
-color:#cbd5e1;
-}
+    .contact{
+      text-align:center;
+    }
 
-footer{
-padding:40px;
-text-align:center;
-color:#94a3b8;
-border-top:1px solid rgba(255,255,255,0.08);
-margin-top:80px;
-}
+    .contact p{
+      margin-bottom:15px;
+      color:#cbd5e1;
+    }
 
-@media(max-width:900px){
+    footer{
+      text-align:center;
+      padding:30px 0;
+      border-top:1px solid rgba(255,255,255,0.08);
+      color:#94a3b8;
+    }
 
-.hero h1{
-font-size:48px;
-}
+    @media(max-width:768px){
 
-.about{
-grid-template-columns:1fr;
-}
+      .hero h1{
+        font-size:2.7rem;
+      }
 
-nav{
-padding:18px 5%;
-}
+      .about{
+        grid-template-columns:1fr;
+      }
 
-section{
-padding:90px 5%;
-}
+      .nav-links{
+        gap:15px;
+        font-size:0.9rem;
+      }
+    }
 
-.hero{
-padding:0 5%;
-}
-
-}
-
-</style>
+  </style>
 
 
 
 
 <nav>
-<h1>OH</h1>
+  <div class="container nav-content">
+    <div class="logo">Ofer Hillman</div>
 
-<div>
-<a href="#about">About</a>
-<a href="#experience">Experience</a>
-<a href="#skills">Skills</a>
-<a href="#contact">Contact</a>
-</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
 </nav>
 
 <section class="hero">
+  <div class="container hero-content">
+    <h1>Business Intelligence <span>Developer</span></h1>
 
-<div class="hero-content">
+    <p>
+      BI Developer with strong experience in Microsoft Fabric, Power BI,
+      SQL and data modeling. Building scalable analytics solutions,
+      executive dashboards and data-driven insights that support strategic decision-making.
+    </p>
 
-<h2>Business Intelligence Developer</h2>
-
-<h1>
-Ofer Hillman
-</h1>
-
-<p>
-Designing scalable BI solutions, executive dashboards, and data-driven experiences using Microsoft Fabric, Power BI, SQL and modern analytics technologies.
-</p>
-
-<div class="buttons">
-<a class="btn primary" href="#contact">Contact Me</a>
-<a class="btn secondary" href="mailto:ofermeir123@gmail.com">Email</a>
-</div>
-
-</div>
-
-</section>
-
-<section id="about">
-
-</section>
-
+    </div></section>
